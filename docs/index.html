@@ -58,27 +58,28 @@ footer{font-size:.84rem}
 <body>
 <header class="wrap">
 <div class="brand">KTPSO <span>/ UAV-WSN</span></div>
-<nav aria-label="Project"><a href="#code">Code</a><a href="#method">Method</a><a href="#citation">Cite</a><a id="repo" hidden>GitHub ↗</a></nav>
+<nav aria-label="Project"><a href="#code">Code</a><a href="#method">Method</a><a href="#citation">Cite</a><a href="https://github.com/larrylai1997/KTPSO-UAV-WSN">GitHub ↗</a></nav>
 </header>
 <main>
 <div class="wrap">
 <div class="hero">
-<div class="label">IEEE Internet of Things Journal · 2024</div>
+<div class="label">IEEE Internet of Things Journal (IEEE IoTJ) · 2024</div>
 <h1>Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks</h1>
 <p class="authors">Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and MengChu Zhou</p>
 <div class="actions">
 <a class="primary" href="https://doi.org/10.1109/JIOT.2024.3369722">Read the paper ↗</a>
 <a href="https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf">Full text (PDF)</a>
+<a href="https://github.com/larrylai1997/Energy-Efficient-Scheduling-in-UAV-Assisted-Hierarchical-Wireless-Sensor-Networks">Paper guide &amp; experiments ↗</a>
 <a href="paper.bib" download>Download BibTeX ↓</a>
 </div>
 </div>
 <section id="code" class="status" aria-label="Code availability">
 <strong>MATLAB code · Documentation only</strong>
-<p>This project has no software release yet. The original supplementary files are available through the <a href="https://ieeexplore.ieee.org/document/10445189/">IEEE Xplore article</a>.</p>
+<p>The <a href="https://github.com/larrylai1997/KTPSO-UAV-WSN">KTPSO-UAV-WSN repository</a> currently contains project documentation. Follow it for MATLAB implementation updates. The original supplementary files are available through the <a href="https://ieeexplore.ieee.org/document/10445189/">IEEE Xplore article</a>.</p>
 </section>
 <section id="method">
 <h2>How KTPSO schedules a collection round</h2>
-<p>Sensor locations can stay the same across flights even as batteries drain. Knowledge transfer-based particle swarm optimization (KTPSO) uses good solutions from the previous round to start the next search. It weighs sensor transmission energy against UAV flight energy across three linked decisions.</p>
+<p>Sensor locations can stay the same across flights even as batteries drain. Knowledge transfer-based particle swarm optimization (KTPSO) uses good solutions from the previous round to start the next search. In the paper’s energy-efficient UAV-assisted hierarchical architecture for wireless sensor networks (EUW), KTPSO weighs sensor transmission energy against UAV flight energy across three linked decisions.</p>
 <div class="grid">
 <article><div class="label">01 / Network</div><h3>Choose cluster heads</h3><p>Which sensors have enough energy to collect data from nearby members and relay it to the UAV?</p></article>
 <article><div class="label">02 / Timing</div><h3>Allocate transmission slots</h3><p>When should each member transmit so that it delivers its data despite interference from other clusters?</p></article>
@@ -94,13 +95,5 @@ footer{font-size:.84rem}
 </div></section>
 </main>
 <footer class="wrap"><strong>KTPSO-UAV-WSN</strong><a href="#code">Code availability ↑</a></footer>
-<script>
-const account = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
-if (account) {
-  const link = document.getElementById('repo');
-  link.href = 'https://github.com/' + account[1] + '/KTPSO-UAV-WSN';
-  link.hidden = false;
-}
-</script>
 </body>
 </html>

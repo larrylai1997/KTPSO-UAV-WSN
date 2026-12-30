@@ -1,10 +1,14 @@
 # Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks
 
-**KTPSO-UAV-WSN** is a project for the MATLAB implementation of knowledge transfer-based particle swarm optimization (KTPSO) described in the paper by Rui Lai and colleagues.
+**[Project website](https://larrylai1997.github.io/KTPSO-UAV-WSN/)** · **[Paper guide and experimental settings](https://github.com/larrylai1997/Energy-Efficient-Scheduling-in-UAV-Assisted-Hierarchical-Wireless-Sensor-Networks)** · [Full text (PDF)](https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf) · [BibTeX](docs/paper.bib) · [Changelog](CHANGELOG.md)
 
-**Current status** · Documentation only. This repository contains no MATLAB source code, executable experiments, or reproduced results yet. For the original supplementary files, see the [IEEE Xplore article](https://ieeexplore.ieee.org/document/10445189/).
+Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and MengChu Zhou
 
-[Paper DOI](https://doi.org/10.1109/JIOT.2024.3369722) · [Full text (PDF)](https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf) · [BibTeX](docs/paper.bib) · [Changelog](CHANGELOG.md)
+*IEEE Internet of Things Journal* (**IEEE IoTJ**), 11(11), 20194–20206, June 2024 · [DOI 10.1109/JIOT.2024.3369722](https://doi.org/10.1109/JIOT.2024.3369722)
+
+**KTPSO-UAV-WSN** is the MATLAB project for knowledge transfer-based particle swarm optimization (**KTPSO**). The paper uses KTPSO to schedule data collection in its energy-efficient UAV-assisted hierarchical architecture for wireless sensor networks (**EUW**).
+
+**Code availability** · This repository currently contains documentation only. For the original MATLAB files, see the supplementary material on [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/).
 
 ## What does KTPSO optimize?
 
