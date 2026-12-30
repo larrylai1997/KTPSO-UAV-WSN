@@ -8,7 +8,7 @@ Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and
 
 **KTPSO-UAV-WSN** is the MATLAB project for knowledge transfer-based particle swarm optimization (**KTPSO**). The paper uses KTPSO to schedule data collection in its energy-efficient UAV-assisted hierarchical architecture for wireless sensor networks (**EUW**).
 
-**Code availability** · This repository currently contains documentation only. For the original MATLAB files, see the supplementary material on [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/).
+**MATLAB source** · [KTPSO.m](https://github.com/larrylai1997/KTPSO-UAV-WSN/blob/main/algorithms/KTPSO.m) is now public. It contains the main optimization loop and the exemplar update function. Running it requires `exemplar_ini` and a fitness function. We will add the remaining code in future updates.
 
 ## What does KTPSO optimize?
 
@@ -20,11 +20,11 @@ KTPSO reuses information from high-quality solutions found in the previous colle
 
 ## Repository layout
 
-The directories below are reserved for future contributions.
+The optimizer is in `algorithms/`. The remaining MATLAB directories are reserved for upcoming updates.
 
-| Directory | Planned contents |
+| Directory | Purpose |
 | --- | --- |
-| [algorithms/](algorithms/) | KTPSO, exemplar updates, and knowledge transfer |
+| [algorithms/](algorithms/) | [KTPSO.m](algorithms/KTPSO.m) and its exemplar update function |
 | [models/](models/) | Channel rates, energy models, fitness, and constraints |
 | [trajectory/](trajectory/) | UAV paths and flight dynamics |
 | [configs/](configs/) | Scenario definitions, parameter bounds, and units |
