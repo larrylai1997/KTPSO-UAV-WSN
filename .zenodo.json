@@ -1,0 +1,20 @@
+{
+  "title": "KTPSO-UAV-WSN: MATLAB optimizer for Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks",
+  "creators": [
+    {"name": "KTPSO-UAV-WSN contributors"}
+  ],
+  "description": "<p>Official MATLAB code for the KTPSO optimizer described in the IEEE Internet of Things Journal article (2024). This initial distribution includes algorithms/KTPSO.m, which contains the main optimization loop and exemplar update. The initializer, objective function and full experiments are not included. Follow the <a href=\"https://github.com/larrylai1997/KTPSO-UAV-WSN\">GitHub repository</a> for updates.</p><p>All rights reserved. This deposit grants no additional license.</p>",
+  "license": "other-closed",
+  "keywords": ["KTPSO", "MATLAB", "particle swarm optimization", "UAV", "wireless sensor networks"],
+  "related_identifiers": [
+    {
+      "identifier": "10.1109/JIOT.2024.3369722",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://larrylai1997.github.io/KTPSO-UAV-WSN/",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
