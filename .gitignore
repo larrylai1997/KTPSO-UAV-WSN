@@ -1,0 +1,12 @@
+# MATLAB editor backups and local build output
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+# Local desktop and editor settings
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

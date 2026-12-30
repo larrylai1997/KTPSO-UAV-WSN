@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks | KTPSO</title>
+<meta name="description" content="KTPSO for UAV-assisted wireless sensor networks. Research overview, paper, BibTeX citation, and MATLAB project status for IEEE IoT Journal article 10.1109/JIOT.2024.3369722.">
+<meta name="citation_title" content="Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks">
+<meta name="citation_author" content="Rui Lai">
+<meta name="citation_author" content="Boyuan Zhang">
+<meta name="citation_author" content="Guanghong Gong">
+<meta name="citation_author" content="Haitao Yuan">
+<meta name="citation_author" content="Jinhong Yang">
+<meta name="citation_author" content="Jia Zhang">
+<meta name="citation_author" content="MengChu Zhou">
+<meta name="citation_journal_title" content="IEEE Internet of Things Journal">
+<meta name="citation_publication_date" content="2024/06/01">
+<meta name="citation_doi" content="10.1109/JIOT.2024.3369722">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122e38;--sea:#006958;--line:#c7d7d3;--soft:#edf4ef}
+body{margin:0;background:#fafbf7;color:var(--ink);font:17px/1.58 system-ui,sans-serif}
+.wrap{width:min(1140px,90%);margin:auto}
+header,nav,.actions,footer{display:flex;align-items:center;flex-wrap:wrap;gap:1.25rem}
+header,footer{justify-content:space-between;padding:22px 0;font-size:.91rem}
+header{border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:-.03em;font-size:1.08rem}
+.brand span{color:var(--sea)}
+a{color:var(--sea);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #bb6310;outline-offset:5px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.hero{padding:clamp(48px,7vw,94px) 0 52px}
+.label{font:600 .79rem/1.6 ui-monospace,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--sea)}
+h1,h2{font:normal clamp(2.4rem,5.5vw,4.8rem)/1.05 Georgia,serif;letter-spacing:-.043em;margin:.34em 0;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:clamp(2rem,3.5vw,3.2rem);margin:0}
+.authors{max-width:735px;color:#405b62;font-size:1.1rem}
+.actions{margin-top:30px;gap:12px 22px;font-size:.95rem;font-weight:600}
+.primary{background:var(--sea);color:white;padding:12px 21px;border-radius:6px;text-decoration:none}
+.primary:hover{background:#10473d}
+.status{background:var(--soft);border-left:4px solid var(--sea);padding:18px 24px}
+.status p{margin:4px 0}
+section{padding:54px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:32px}
+article{border-top:1px solid var(--line);padding-top:16px}
+h3{font-size:1.18rem;line-height:1.32;margin:10px 0}
+article p{margin:0;color:#405b62}
+.dark{background:var(--ink);color:white}
+.dark .label,.dark a{color:#99e8ca}
+.dark h2{margin:.3em 0}
+.dark p{max-width:810px;overflow-wrap:anywhere}
+footer{font-size:.84rem}
+@media(max-width:740px){.grid{grid-template-columns:1fr}nav{gap:14px}header{gap:12px}section{padding:36px 0}.actions{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div class="brand">KTPSO <span>/ UAV-WSN</span></div>
+<nav aria-label="Project"><a href="#code">Code</a><a href="#method">Method</a><a href="#citation">Cite</a><a id="repo" hidden>GitHub ↗</a></nav>
+</header>
+<main>
+<div class="wrap">
+<div class="hero">
+<div class="label">IEEE Internet of Things Journal · 2024</div>
+<h1>Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks</h1>
+<p class="authors">Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and MengChu Zhou</p>
+<div class="actions">
+<a class="primary" href="https://doi.org/10.1109/JIOT.2024.3369722">Read the paper ↗</a>
+<a href="https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf">Full text (PDF)</a>
+<a href="paper.bib" download>Download BibTeX ↓</a>
+</div>
+</div>
+<section id="code" class="status" aria-label="Code availability">
+<strong>MATLAB code · Documentation only</strong>
+<p>This project has no software release yet. The original supplementary files are available through the <a href="https://ieeexplore.ieee.org/document/10445189/">IEEE Xplore article</a>.</p>
+</section>
+<section id="method">
+<h2>How KTPSO schedules a collection round</h2>
+<p>Sensor locations can stay the same across flights even as batteries drain. Knowledge transfer-based particle swarm optimization (KTPSO) uses good solutions from the previous round to start the next search. It weighs sensor transmission energy against UAV flight energy across three linked decisions.</p>
+<div class="grid">
+<article><div class="label">01 / Network</div><h3>Choose cluster heads</h3><p>Which sensors have enough energy to collect data from nearby members and relay it to the UAV?</p></article>
+<article><div class="label">02 / Timing</div><h3>Allocate transmission slots</h3><p>When should each member transmit so that it delivers its data despite interference from other clusters?</p></article>
+<article><div class="label">03 / Flight</div><h3>Plan the UAV route</h3><p>Which path lets the UAV receive the aggregated data and return to its starting point within the flight limits?</p></article>
+</div>
+</section>
+</div>
+<section class="dark" id="citation"><div class="wrap">
+<div class="label">Reference · Volume 11 · Issue 11</div>
+<h2>Cite the paper</h2>
+<p>Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and MengChu Zhou. “Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks.” <em>IEEE Internet of Things Journal</em>, 11(11), 20194–20206, June 2024.</p>
+<a href="https://doi.org/10.1109/JIOT.2024.3369722">doi:10.1109/JIOT.2024.3369722</a>
+</div></section>
+</main>
+<footer class="wrap"><strong>KTPSO-UAV-WSN</strong><a href="#code">Code availability ↑</a></footer>
+<script>
+const account = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+if (account) {
+  const link = document.getElementById('repo');
+  link.href = 'https://github.com/' + account[1] + '/KTPSO-UAV-WSN';
+  link.hidden = false;
+}
+</script>
+</body>
+</html>

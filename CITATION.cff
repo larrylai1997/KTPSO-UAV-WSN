@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the original research article when referring to KTPSO."
+title: "KTPSO-UAV-WSN"
+authors:
+  - name: "KTPSO-UAV-WSN contributors"
+preferred-citation:
+  type: article
+  title: "Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks"
+  authors:
+    - family-names: "Lai"
+      given-names: "Rui"
+    - family-names: "Zhang"
+      given-names: "Boyuan"
+    - family-names: "Gong"
+      given-names: "Guanghong"
+    - family-names: "Yuan"
+      given-names: "Haitao"
+    - family-names: "Yang"
+      given-names: "Jinhong"
+    - family-names: "Zhang"
+      given-names: "Jia"
+    - family-names: "Zhou"
+      given-names: "MengChu"
+  journal: "IEEE Internet of Things Journal"
+  volume: 11
+  issue: 11
+  year: 2024
+  month: 6
+  start: 20194
+  end: 20206
+  doi: "10.1109/JIOT.2024.3369722"
