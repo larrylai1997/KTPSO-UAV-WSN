@@ -36,7 +36,7 @@ The optimizer is in `algorithms/`. The remaining MATLAB directories are reserved
 
 ## Versions and reproducibility
 
-The journal hosts the [original supplementary material](https://ieeexplore.ieee.org/document/10445189/). Files added here later may differ from that publication. See the [implementation notes](docs/implementation_notes.md) for the distinction and the [reproduction guide](docs/reproduction.md) for what to record with an experiment.
+See the [implementation notes](docs/implementation_notes.md) for optimizer dependencies and the [reproduction guide](docs/reproduction.md) for what to record with an experiment.
 
 For the scheduling problem and its constraints, see the [model overview](docs/mathematical_model.md). The [changelog](CHANGELOG.md) records changes made in this repository.
 
@@ -63,4 +63,4 @@ Open [docs/index.html](docs/index.html) locally to preview the site. For GitHub 
 
 ## Licensing
 
-No software license has been selected. Refer to the original publication for the terms governing its supplementary material.
+All rights reserved. No additional license is granted.

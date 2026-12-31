@@ -9,7 +9,7 @@
   "related_identifiers": [
     {
       "identifier": "10.1109/JIOT.2024.3369722",
-      "relation": "isSupplementTo",
+      "relation": "references",
       "resource_type": "publication-article"
     },
     {
